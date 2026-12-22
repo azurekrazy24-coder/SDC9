@@ -18,3 +18,4 @@ Repository ini dibuat untuk Tugas 1 tentang Pengenalan Version Control dan Git.
 1. Membuat README awal
 2. Menambahkan .gitignore
 3. Menambahkan riwayat pengembangan
+"# SDC9" 
